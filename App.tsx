@@ -357,6 +357,7 @@ const App: React.FC = () => {
               <span className="text-amber-500 italic">prazer de beber</span>
             </h1>
 
+            <p className="sr-only">Bar e coquetelaria para casamentos, aniversários e eventos corporativos em Maringá e região, com drinks preparados na hora pela equipe da BA Eventos.</p>
             <p className="text-xl sm:text-2xl text-stone-200 max-w-xl mx-auto leading-relaxed font-light">
               Deixe a mesmice pra trás e se jogue numa aventura de sabores incríveis!
             </p>
@@ -669,6 +670,27 @@ const App: React.FC = () => {
                 <ChevronRight className="group-hover:translate-x-1 transition-transform" />
               </button>
             </form>
+          </div>
+        </div>
+      </section>
+
+      {/* Perguntas frequentes: também ajudam quem busca no Google */}
+      <section id="faq" className="py-16 sm:py-24 px-6 bg-stone-950/40 border-t border-stone-900">
+        <div className="max-w-3xl mx-auto">
+          <h2 className="text-4xl sm:text-5xl font-bold text-white tracking-tighter uppercase text-center mb-12">Perguntas <span className="text-amber-500 italic">frequentes</span></h2>
+          <div className="space-y-4">
+            <details className="group rounded-2xl border border-stone-800 bg-stone-900/50 p-6">
+              <summary className="cursor-pointer font-bold text-white list-none flex justify-between items-center">Quanto custa um bar para evento em Maringá?<span className="text-amber-500 group-open:rotate-45 transition-transform text-2xl leading-none">+</span></summary>
+              <p className="text-stone-400 mt-4 leading-relaxed">A Experiência Completa começa em R$ 1.600, com o menu Essencial. O valor final depende do número de convidados e do menu escolhido, e é confirmado na proposta.</p>
+            </details>
+            <details className="group rounded-2xl border border-stone-800 bg-stone-900/50 p-6">
+              <summary className="cursor-pointer font-bold text-white list-none flex justify-between items-center">O bar inclui equipe e estrutura?<span className="text-amber-500 group-open:rotate-45 transition-transform text-2xl leading-none">+</span></summary>
+              <p className="text-stone-400 mt-4 leading-relaxed">Sim. Na Experiência Completa, o balcão, a estrutura, a equipe e os drinks preparados na hora estão incluídos, com até 5 horas de atendimento.</p>
+            </details>
+            <details className="group rounded-2xl border border-stone-800 bg-stone-900/50 p-6">
+              <summary className="cursor-pointer font-bold text-white list-none flex justify-between items-center">Vocês atendem fora de Maringá?<span className="text-amber-500 group-open:rotate-45 transition-transform text-2xl leading-none">+</span></summary>
+              <p className="text-stone-400 mt-4 leading-relaxed">Atendemos Maringá e região. Para locais mais distantes, o deslocamento é cobrado à parte e informado na proposta.</p>
+            </details>
           </div>
         </div>
       </section>
