@@ -689,7 +689,7 @@ const App: React.FC = () => {
             </details>
             <details className="group rounded-2xl border border-stone-800 bg-stone-900/50 p-6">
               <summary className="cursor-pointer font-bold text-white list-none flex justify-between items-center">Vocês atendem fora de Maringá?<span className="text-amber-500 group-open:rotate-45 transition-transform text-2xl leading-none">+</span></summary>
-              <p className="text-stone-400 mt-4 leading-relaxed">Atendemos Maringá e região. Para locais mais distantes, o deslocamento é cobrado à parte e informado na proposta.</p>
+              <p className="text-stone-400 mt-4 leading-relaxed">Atendemos Maringá e região, em um raio de até 20 km. Para locais mais distantes, avaliamos caso a caso e o deslocamento é cobrado à parte, informado na proposta.</p>
             </details>
           </div>
         </div>
